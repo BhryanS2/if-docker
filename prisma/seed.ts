@@ -8,7 +8,7 @@ import { prisma } from '../src/lib/prisma'
 // }
 
 async function seed() {
-  await prisma.Task.create({
+  await prisma.task.create({
     data: {
       title: 'Task 1',
       description: 'This is the first task',
